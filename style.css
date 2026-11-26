@@ -1,0 +1,34 @@
+:root{font-family:system-ui,sans-serif;color:#fff8ec;background:#181b1f;color-scheme:dark}
+*{box-sizing:border-box}
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 12% 0%, #7c242b 0%, transparent 52%),
+    radial-gradient(ellipse at 95% 90%, #175139 0%, transparent 58%),
+    linear-gradient(150deg, #222429, #141619 60%, #202624);
+}
+
+[hidden]{display:none!important}
+#menu{max-width:40rem;margin:auto;padding:max(3rem,env(safe-area-inset-top)) max(1.25rem,env(safe-area-inset-right)) max(2rem,env(safe-area-inset-bottom)) max(1.25rem,env(safe-area-inset-left))}
+.intro{padding:0 0 2rem;border-bottom:3px solid transparent;border-image:linear-gradient(90deg,#ed3640,#ffca38 48%,#2ba468) 1;margin-bottom:1rem}
+h1{color:#ffd45e;font-size:clamp(3rem,11vw,5rem);letter-spacing:-.075em;line-height:1;margin:.6rem 0}
+p{margin:.8rem 0 0;line-height:1.55;color:#d8d3cc}
+nav{display:grid;gap:.65rem}
+.card{display:flex;align-items:center;gap:1rem;background:#25282d;border:1px solid #47464a;border-radius:12px;padding:.9rem;color:inherit;text-decoration:none}
+.card:hover{background:#343035}
+.option-logo{display:grid;place-items:center;flex:0 0 clamp(4.5rem,27vw,8rem);height:3.75rem;overflow:hidden;border-radius:8px;background:#f6f8f5;padding:.25rem}
+.option-logo img{display:block;width:100%;height:100%;min-height:0;object-fit:contain}
+strong,small{display:block}
+strong{color:#ffe29c;font-size:1.1rem}
+small{font-size:.875rem;color:#d8d3cc;margin-top:.12rem}
+details{margin-top:1.5rem;border-top:1px solid #47464a;padding-top:.5rem}
+summary{cursor:pointer;min-height:44px;padding:.6rem 0;color:#ffd45e}
+:focus-visible{outline:3px solid #ffd45e;outline-offset:3px}
+#viewer{height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr);padding-bottom:env(safe-area-inset-bottom)}
+.toolbar{display:flex;align-items:center;gap:.6rem;padding:max(.5rem,env(safe-area-inset-top)) max(.6rem,env(safe-area-inset-right)) .5rem max(.6rem,env(safe-area-inset-left));flex-wrap:wrap}
+.toolbar h2{font-size:1rem;margin:0;flex:1}
+.toolbar button,.toolbar a{display:inline-flex;align-items:center;min-height:44px;padding:0 .65rem;border:1px solid #78613a;border-radius:8px;background:#25282d;color:#fff8ec;font:inherit;font-size:.875rem;text-decoration:none;cursor:pointer}
+iframe{display:block;width:100%;height:100%;border:0;background:white}
+
+.hub-logo{display:block;width:min(100%,22rem);height:auto;border-radius:12px}
