@@ -1,5 +1,5 @@
-const cacheName = 'hub-pmrv-v5';
-const files = ['./', './style.css', './app.js', './vendor/gsap.min.js', './manifest.webmanifest', './icon-192.png', './icon-512.png',
+const cacheName = 'hub-pmrv-v6';
+const files = ['./', './style.css', './fonts/manrope.woff2', './app.js', './vendor/gsap.min.js', './manifest.webmanifest', './icon-192.png', './icon-512.png',
   './logos/hub-pmrv.jpg', './logos/logo-conecta1.png', './logos/logo-pmsc.png', './logos/logo-portal.jpg', './logos/logo-pmrv-sc.png'];
 
 self.addEventListener('install', event => {

@@ -1,4 +1,11 @@
-:root{font-family:system-ui,sans-serif;color:#fff8ec;background:#181b1f;color-scheme:dark}
+@font-face {
+  font-family: Manrope;
+  src: url("./fonts/manrope.woff2") format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+}
+
+:root{font-family:Manrope,system-ui,sans-serif;color:#fff8ec;background:#181b1f;color-scheme:dark}
 *{box-sizing:border-box}
 body {
   margin: 0;
@@ -15,13 +22,29 @@ body {
 h1{color:#ffd45e;font-size:clamp(3rem,11vw,5rem);letter-spacing:-.075em;line-height:1;margin:.6rem 0}
 p{margin:.8rem 0 0;line-height:1.55;color:#d8d3cc}
 nav{display:grid;gap:.65rem}
-.card{display:flex;align-items:center;gap:.75rem;background:#25282d;border:1px solid #47464a;border-radius:12px;padding:.65rem;color:inherit;text-decoration:none}
-.card:hover{background:#343035}
+.card {
+  --highlight: 0;
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  padding: .65rem;
+  border: 1px solid rgb(200 211 226 / 20%);
+  border-radius: 12px;
+  background:
+    linear-gradient(110deg, rgb(86 187 169 / var(--highlight)), transparent 80%),
+    linear-gradient(120deg, #272d37, #23262e);
+  color: inherit;
+  text-decoration: none;
+}
+.card:focus-visible, .card:active { border-color: #91e5cd; }
+@media (hover: hover) {
+  .card:hover { border-color: #91e5cd; }
+}
 .option-logo{display:grid;place-items:center;flex:0 0 clamp(3.5rem,21vw,6.5rem);height:2.75rem;overflow:hidden;border-radius:8px;background:#f6f8f5;padding:.25rem}
 .option-logo img{display:block;width:100%;height:100%;min-height:0;object-fit:contain}
 strong,small{display:block}
-strong{color:#ffe29c;font-size:1rem}
-small{font-size:.875rem;color:#d8d3cc;margin-top:.12rem}
+strong{color:#f4f7ff;font-size:1rem;font-weight:800;letter-spacing:-.015em}
+small{font-size:.875rem;color:#bdcadb;margin-top:.12rem}
 details{margin-top:1.5rem;border-top:1px solid #47464a;padding-top:.5rem}
 summary{cursor:pointer;min-height:44px;padding:.6rem 0;color:#ffd45e}
 :focus-visible{outline:3px solid #ffd45e;outline-offset:3px}
